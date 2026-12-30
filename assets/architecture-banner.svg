@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="100%" stop-color="#0e1422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="20" fill="url(#archBg)" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="44" y="52" fill="#00E5FF" font-family="monospace" font-size="13" font-weight="700">SYSTEM ARCHITECTURE // SINGLE CODEBASE → MULTI-SURFACE DELIVERY</text>
+  <text x="44" y="84" fill="#ffffff" font-family="system-ui, sans-serif" font-size="26" font-weight="800">Client Engine, Anti-Tamper Shield &amp; Cloudflare Edge Backend</text>
+
+  <!-- 4 Architecture Boxes -->
+  <g font-family="system-ui, sans-serif">
+    <!-- Box 1 -->
+    <rect x="44" y="122" width="250" height="205" rx="16" fill="#0c1522" stroke="#00E5FF" stroke-opacity="0.5"/>
+    <text x="64" y="158" fill="#00E5FF" font-family="monospace" font-size="12" font-weight="700">01 // GAME ENGINE</text>
+    <text x="64" y="186" fill="#ffffff" font-size="18" font-weight="800">PixiJS + Matter.js</text>
+    <text x="64" y="218" fill="#a8bbd0" font-size="13">• 16 Meme Isotope Stages</text>
+    <text x="64" y="242" fill="#a8bbd0" font-size="13">• Responsive BallScale</text>
+    <text x="64" y="266" fill="#a8bbd0" font-size="13">• 15-Track Smart Radio</text>
+    <text x="64" y="290" fill="#a8bbd0" font-size="13">• Offline Local Libs</text>
+
+    <!-- Arrow 1->2 -->
+    <path d="M 302 224 L 332 224" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="332,218 344,224 332,230" fill="#00E5FF"/>
+
+    <!-- Box 2 -->
+    <rect x="346" y="122" width="250" height="205" rx="16" fill="#171022" stroke="#FF2E93" stroke-opacity="0.5"/>
+    <text x="366" y="158" fill="#FF6DB6" font-family="monospace" font-size="12" font-weight="700">02 // SHIELD BUILD</text>
+    <text x="366" y="186" fill="#ffffff" font-size="18" font-weight="800">Anti-Tamper Layer</text>
+    <text x="366" y="218" fill="#a8bbd0" font-size="13">• Merged Sealed Config</text>
+    <text x="366" y="242" fill="#a8bbd0" font-size="13">• Brand Integrity Check</text>
+    <text x="366" y="266" fill="#a8bbd0" font-size="13">• Domain / TG-Only Gate</text>
+    <text x="366" y="290" fill="#a8bbd0" font-size="13">• JS Obfuscation Pipeline</text>
+
+    <!-- Arrow 2->3 -->
+    <path d="M 604 224 L 634 224" stroke="#FF2E93" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="634,218 646,224 634,230" fill="#FF2E93"/>
+
+    <!-- Box 3 -->
+    <rect x="648" y="122" width="250" height="205" rx="16" fill="#17150a" stroke="#FFB020" stroke-opacity="0.5"/>
+    <text x="668" y="158" fill="#FFB020" font-family="monospace" font-size="12" font-weight="700">03 // CLOUDFLARE EDGE</text>
+    <text x="668" y="186" fill="#ffffff" font-size="18" font-weight="800">Pages Functions + D1</text>
+    <text x="668" y="218" fill="#a8bbd0" font-size="13">• HMAC-SHA256 Auth</text>
+    <text x="668" y="242" fill="#a8bbd0" font-size="13">• Global D1 Leaderboard</text>
+    <text x="668" y="266" fill="#a8bbd0" font-size="13">• Anti-Cheat Score Caps</text>
+    <text x="668" y="290" fill="#a8bbd0" font-size="13">• Daily Quests &amp; Telemetry</text>
+
+    <!-- Arrow 3->4 -->
+    <path d="M 906 224 L 936 224" stroke="#FFB020" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="936,218 948,224 936,230" fill="#FFB020"/>
+
+    <!-- Box 4 -->
+    <rect x="950" y="122" width="206" height="205" rx="16" fill="#0c1a13" stroke="#A4E35B" stroke-opacity="0.5"/>
+    <text x="970" y="158" fill="#A4E35B" font-family="monospace" font-size="12" font-weight="700">04 // TARGETS</text>
+    <text x="970" y="186" fill="#ffffff" font-size="18" font-weight="800">All Platforms</text>
+    <text x="970" y="218" fill="#a8bbd0" font-size="13">• mems.pages.dev</text>
+    <text x="970" y="242" fill="#a8bbd0" font-size="13">• Telegram Mini App</text>
+    <text x="970" y="266" fill="#a8bbd0" font-size="13">• Win / Linux / macOS</text>
+    <text x="970" y="290" fill="#a8bbd0" font-size="13">• Home Server Woolf</text>
+  </g>
+</svg>
