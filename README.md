@@ -4,10 +4,10 @@
   <img src="assets/hero-banner.svg" alt="Meme Lab: Isotope Evolution Hero Banner" width="100%" />
 </p>
 
-<h1>Meme Lab: Isotope Evolution &mdash; WebGL Physics Arcade, Smart Radio &amp; Cloudflare Edge Backend</h1>
+<h1>Meme Lab: Isotope Evolution - WebGL Physics Arcade, Smart Radio &amp; Go / Cloudflare Backend</h1>
 
 <p>
-  <strong>A high-juice 20-stage Suika-style physics merge arcade ("Acid Singularity" v2.0) engineered with PixiJS v7, Matter.js, live Skin Pack hot-swap, 4-skin Smart Radio, Anti-Cheat 2.0 sessions, Web Guest Auth, and Cloudflare Pages + D1 Edge.</strong>
+  <strong>A high-juice 20-stage Suika-style physics merge arcade ("v2.5.1 Techno AI &amp; Go Monolith") engineered with PixiJS v7, fixed-step Matter.js, live Skin Pack hot-swap, 6-skin Techno AI Smart Radio (Base / Server / Local MP3), Anti-Cheat 2.0 sessions, Web Guest Auth, and Go + Cloudflare D1 Edge.</strong>
 </p>
 
 <p>
@@ -19,7 +19,7 @@
 </p>
 
 <p>
-  <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-Contact-10b981?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/jolds8888-blip"><img src="https://img.shields.io/badge/Developer-Dmitry-10b981?style=flat-square" alt="Developer Dmitry"></a>
   <a href="https://t.me/cutflow_studoi"><img src="https://img.shields.io/badge/Telegram-Channel-06b6d4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
   <a href="https://discord.gg/rGnzpbbUn"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/jolds8888-blip"><img src="https://img.shields.io/badge/GitHub-@jolds8888--blip-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -99,15 +99,16 @@ See [`examples/cloudflare_tg_hmac.js`](examples/cloudflare_tg_hmac.js) for the z
 ### 3. Cloudflare Edge Backend (Pages Functions + D1)
 Hosted directly alongside the static game on Cloudflare Pages (`mems.pages.dev/api/*`):
 
-- **`GET /api/health`** &mdash; Checks D1 binding, Telegram secret readiness, and runtime status.
-- **`GET / POST /api/leaderboard`** &mdash; Global TOP-50 leaderboard backed by Cloudflare D1 (SQLite at the edge) with Telegram `initData` validation and anti-cheat score sanity checks.
-- **`GET /api/daily`** &mdash; Deterministic UTC daily isotope quests with reward multipliers.
-- **`GET / POST /api/telemetry`** &mdash; Live global synthesis counters (total runs, Gigachad / Mars unlocks) displayed directly on the showcase site.
+- **`GET /api/health`** - Checks SQLite WAL / D1 binding, Telegram secret readiness, and runtime status.
+- **`POST /api/session/start` &amp; `GET / POST /api/leaderboard`** - Mandatory single-use HMAC session tokens + Global / Chat / Daily leaderboards backed by SQLite WAL (Go) or Cloudflare D1 with Telegram `initData` HMAC, Web Guest auth, and anti-cheat score sanity checks.
+- **`GET / POST /api/daily`** - Deterministic UTC daily isotope quests with reward points synced for both Telegram and `[WEB]` players.
+- **`GET /api/playlists` &amp; `/music/*`** - Dynamic playlist scanner serving extra server MP3/OGG/WAV folders and Cloudflare R2 manifests cleanly into Smart Radio.
+- **`GET / POST /api/telemetry`** - Live global synthesis counters (total runs, Gigachad / Mars / Singularity unlocks) displayed directly on the showcase portal.
 
 ### 4. Cross-Platform Delivery &amp; SHA-256 Releases
-- **Web &amp; Telegram Mini App:** Single-command `npm run build:web` / `npm run build:protected`.
-- **Self-Hosted Docker ("Woolf"):** Preconfigured `Dockerfile`, `docker-compose.yml`, and hardened `nginx.conf` (`autoindex off`, cache headers, CSP).
-- **Desktop Packaging (`Electron`):** Automated CI matrix produces `.exe`, `.AppImage`, `.deb`, `.dmg`, and `.zip` paired with `SHA256SUMS.txt` checksums so users can verify downloads before running.
+- **29-Page Portal, Telegram Mini App &amp; Store-Safe Builds:** `npm run build:site`, `npm run build:tg`, `npm run build:store`, `npm run build:itch`.
+- **Self-Hosted Go Monolith (Docker + SQLite WAL):** Multi-stage non-root Docker + single static Go binary serving the portal, web game, SQLite WAL API, and custom music playlists.
+- **Desktop Packaging (`Electron`):** Sealed `dist-desktop/` build packed into `.exe`, `.AppImage`, `.deb`, `.dmg`, and `.zip` paired with `SHA256SUMS.txt` checksums (zero plaintext `config.js` in desktop packages).
 
 ---
 
@@ -115,10 +116,10 @@ Hosted directly alongside the static game on Cloudflare Pages (`mems.pages.dev/a
 
 Explore other production AI automation, MCP, and systems repositories by [`@jolds8888-blip`](https://github.com/jolds8888-blip):
 
-- [**`cutflow-studio`**](https://github.com/jolds8888-blip/cutflow-studio) &mdash; Non-Destructive Rust NLE, AI Cinema Engine &amp; 125+ Tool MCP Content Factory ([Live Site](https://cutflow-ai.pages.dev/))
-- [**`agy-mission-control-v2`**](https://github.com/jolds8888-blip/agy-mission-control-v2) &mdash; Telegram Director for Antigravity 2.0 with Voice STT &amp; parallel worker pools
-- [**`n8n-ai-cost-guard`**](https://github.com/jolds8888-blip/n8n-ai-cost-guard) &mdash; Zero-dependency Go LLM firewall, daily USD budget caps &amp; prompt loop circuit breaker
-- [**`ast-context-slicer`**](https://github.com/jolds8888-blip/ast-context-slicer) &mdash; Zero-dependency Python AST MCP server cutting LLM token usage by 89.3%
+- [**`cutflow-studio`**](https://github.com/jolds8888-blip/cutflow-studio) - Non-Destructive Rust NLE, AI Cinema Engine &amp; 125+ Tool MCP Content Factory ([Live Site](https://cutflow-ai.pages.dev/))
+- [**`agy-mission-control-v2`**](https://github.com/jolds8888-blip/agy-mission-control-v2) - Telegram Director for Antigravity 2.0 with Voice STT &amp; parallel worker pools
+- [**`n8n-ai-cost-guard`**](https://github.com/jolds8888-blip/n8n-ai-cost-guard) - Zero-dependency Go LLM firewall, daily USD budget caps &amp; prompt loop circuit breaker
+- [**`ast-context-slicer`**](https://github.com/jolds8888-blip/ast-context-slicer) - Zero-dependency Python AST MCP server cutting LLM token usage by 89.3%
 
 ---
 
@@ -129,7 +130,7 @@ Explore other production AI automation, MCP, and systems repositories by [`@jold
 | Channel | Purpose | Link |
 | :--- | :--- | :--- |
 | **Live Web &amp; Showcase** | Play online, inspect Meme-Dex &amp; DevBlog | [**mems.pages.dev**](https://mems.pages.dev/) |
-| **Telegram Direct** | Custom builds, partnerships &amp; support | [**@dmitry_vac**](https://t.me/dmitry_vac) |
+| **Developer** | Custom builds, partnerships &amp; support | **Dmitry** |
 | **Telegram Channel** | Release notes, devlogs &amp; AI factory updates | [**@cutflow_studoi**](https://t.me/cutflow_studoi) |
 | **Discord Community** | Discussions, feedback &amp; ecosystem hub | [**discord.gg/rGnzpbbUn**](https://discord.gg/rGnzpbbUn) |
 
