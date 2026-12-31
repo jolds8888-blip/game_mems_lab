@@ -7,7 +7,7 @@
 <h1>Meme Lab: Isotope Evolution &mdash; WebGL Physics Arcade, Smart Radio &amp; Cloudflare Edge Backend</h1>
 
 <p>
-  <strong>A high-juice 16-stage Suika-style physics merge arcade engineered with PixiJS v7, Matter.js, responsive mobile/Telegram WebApp scaling, 15-track Smart Radio, multi-layer anti-tamper protection, and a serverless Cloudflare Pages + D1 Edge backend.</strong>
+  <strong>A high-juice 20-stage Suika-style physics merge arcade ("Acid Singularity" v2.0) engineered with PixiJS v7, Matter.js, live Skin Pack hot-swap, 4-skin Smart Radio, Anti-Cheat 2.0 sessions, Web Guest Auth, and Cloudflare Pages + D1 Edge.</strong>
 </p>
 
 <p>
@@ -43,7 +43,7 @@ Most browser mini-games either break when resized on phones, collide audio chann
 
 **Meme Lab** solves every layer cleanly from one modular codebase:
 
-- **Web &amp; Promo Showcase ([mems.pages.dev](https://mems.pages.dev/)):** Obsidian + Cyberpunk interactive landing page, full 16-level Meme-Dex inspector, engineering DevBlog, live reactor demo, and global D1 leaderboard.
+- **Web &amp; Promo Showcase ([mems.pages.dev](https://mems.pages.dev/)):** Obsidian + Cyberpunk interactive landing page, full 20-level Meme-Dex inspector (`classic_meme` / `cyber_alt` live preview), engineering DevBlog, live reactor demo, and global/chat/today D1 leaderboard.
 - **Telegram Mini App &amp; Mobile WebView:** Dynamic `getPlayfieldMetrics()` recalculates walls, `floorY`, HUD clearance, and proportional `ballScale` across 320px phones, OLED viewports, and landscape screens without restarting your active run.
 - **Cross-Platform Desktop (`Electron` + CI):** Automated GitHub Actions builds portable binaries for **Windows (`.exe`)**, **Linux (`.AppImage`, `.deb`)**, and **macOS (`.dmg`, `.zip`)** with `SHA256SUMS.txt` verification.
 
@@ -55,7 +55,7 @@ Most browser mini-games either break when resized on phones, collide audio chann
 | :--- | :--- | :--- |
 | **Rendering &amp; Physics** | `PixiJS v7.3.3` + `Matter.js 0.19.0` | Smooth 60 FPS WebGL canvas decoupled from rigid-body circle physics |
 | **Offline Resilience** | Bundled `libs/` + Vector Fallbacks | Starts instantly even offline or behind strict WebView CSPs |
-| **Evolution Chain** | `16` stages (`r: 13px -> 118px`) | From `Chill Guy` to `Gigachad`, `John Wick`, and `Elon/Mars` |
+| **Evolution Chain** | `20` stages (`r: 13px -> 105px`) | From `Chill Guy` to `Glitch Cat`, `AGI Brain`, `Zen Capybara` &amp; `Singularity` (Ascension ×2) |
 | **Audio Subsystem** | `15` Smart Radio tracks + SFX filter | Auto-ducks overlapping BGM and routes SFX cleanly via whitelist |
 | **Edge Backend** | `Cloudflare Pages Functions + D1` | Zero-cost global leaderboard, daily quests, telemetry &amp; Telegram HMAC auth |
 | **Build Security** | Sealed `app.core.js` + Domain/TG Gate | Eliminates plaintext `config.js` edits in production web bundles |
