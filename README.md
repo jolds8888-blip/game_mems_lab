@@ -19,7 +19,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/jolds8888-blip"><img src="https://img.shields.io/badge/Developer-Dmitry-10b981?style=flat-square" alt="Developer Dmitry"></a>
+  <a href="https://github.com/jolds8888-blip"><img src="https://img.shields.io/badge/Developer-John-10b981?style=flat-square" alt="Developer John"></a>
   <a href="https://t.me/cutflow_studoi"><img src="https://img.shields.io/badge/Telegram-Channel-06b6d4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
   <a href="https://discord.gg/rGnzpbbUn"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/jolds8888-blip"><img src="https://img.shields.io/badge/GitHub-@jolds8888--blip-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -130,12 +130,12 @@ Explore other production AI automation, MCP, and systems repositories by [`@jold
 | Channel | Purpose | Link |
 | :--- | :--- | :--- |
 | **Live Web &amp; Showcase** | Play online, inspect Meme-Dex &amp; DevBlog | [**mems.pages.dev**](https://mems.pages.dev/) |
-| **Developer** | Custom builds, partnerships &amp; support | **Dmitry** |
+| **Developer** | Custom builds, partnerships &amp; support | **John** |
 | **Telegram Channel** | Release notes, devlogs &amp; AI factory updates | [**@cutflow_studoi**](https://t.me/cutflow_studoi) |
 | **Discord Community** | Discussions, feedback &amp; ecosystem hub | [**discord.gg/rGnzpbbUn**](https://discord.gg/rGnzpbbUn) |
 
 <br/>
 
-Built with PixiJS, Matter.js, Cloudflare Edge &amp; Electron by <strong>Dmitry</strong> (<a href="https://github.com/jolds8888-blip"><code>@jolds8888-blip</code></a>)
+Built with PixiJS, Matter.js, Cloudflare Edge &amp; Electron by <strong>John</strong> (<a href="https://github.com/jolds8888-blip"><code>@jolds8888-blip</code></a>)
 
 </div>
